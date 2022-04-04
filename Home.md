@@ -1,4 +1,4 @@
-Welcome to the Genetic Navigation (GA) Wiki pages!
+Welcome to the Genetic Navigation (GA) Wiki pages! Glad to see your interest in GAs. Please use this Wiki for assistance on getting started, running examples, and general tips for expanding this work for your own application!
 
 Here are a couple quick links to help get you around faster:
 
