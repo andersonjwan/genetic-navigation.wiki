@@ -1,1 +1,6 @@
-Welcome to the genetic-navigation wiki!
+Welcome to the Genetic Navigation (GA) Wiki pages!
+
+Here are a couple quick links to help get you around faster:
+
+- [Getting Started](https://github.com/andersonjwan/genetic-navigation/wiki/Getting-Started): If you would like to install/build the tool
+- [Examples](https://github.com/andersonjwan/genetic-navigation/wiki/Examples): If you need help running the exampleshttps://github.com/andersonjwan/genetic-navigation/wiki/_new
