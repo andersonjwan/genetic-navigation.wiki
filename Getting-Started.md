@@ -2,7 +2,7 @@
 To build the project, the set of dependencies required include:
 
 - [Poetry](https://python-poetry.org/)
-- C/C++ compiler with support for CXX20
+- [py-genalg](https://github.com/andersonjwan/genalg)
 
 ## Building
 With the dependencies installed, to build the project, run the following commands in the project's root directory:
