@@ -11,7 +11,7 @@ With the dependencies installed, to build the project, run the following command
 poetry install
 ```
 
-## Setting the compiler
+## Setting the Compiler
 For Unix systems, if you installed a supporting compiler and the installation if failing to build the `py-genalg` package, you set the path/name to the binary of the correct compiler at installation using the following command:
 
 ```bash
