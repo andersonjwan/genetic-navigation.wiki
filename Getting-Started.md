@@ -2,9 +2,10 @@
 To build the project, the set of dependencies required include:
 
 - [Poetry](https://python-poetry.org/)
+- C/C++ compiler with support for C++20
 
 ## Building
-With the dependency installed, to build the project, run the following commands in the project's root directory:
+With the dependencies installed, to build the project, run the following commands in the project's root directory:
 
 ```bash
 poetry install
